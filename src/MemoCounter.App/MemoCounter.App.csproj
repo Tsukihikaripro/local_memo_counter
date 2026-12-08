@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\MemoCounter.ico</ApplicationIcon>
+    <StartupObject>MemoCounter.App.App</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="ViewModels\*.cs" />
+    <Compile Include="MemoCounterDesktopApp.cs" />
+    <Compile Include="UiText.cs" />
+    <None Include="app.manifest" />
+    <Content Include="Assets\MemoCounter.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MemoCounter.Core\MemoCounter.Core.csproj" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+  </ItemGroup>
+
+</Project>
