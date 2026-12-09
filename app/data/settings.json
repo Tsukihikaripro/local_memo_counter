@@ -1,0 +1,10 @@
+﻿{
+    "launchMode":  "DashboardAndStickies",
+    "enableSystemTrayIcon":  true,
+    "closeDashboardToTray":  true,
+    "enableGlobalHotkeys":  true,
+    "stepMemoBehavior":  "InstantWithInlineMemo",
+    "dataDirectoryPath":  "./data",
+    "appTheme":  "Follow System",
+    "stickyNoteOpacity":  0.96
+}

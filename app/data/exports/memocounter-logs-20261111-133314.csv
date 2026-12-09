@@ -1,0 +1,3 @@
+﻿LogId,CounterId,CounterTitle,CategoryTag,Delta,PreviousValue,NewValue,ChangeType,StepMemo,PeriodLabel,Timestamp
+a7a75d8f-819f-42dc-bc7d-e94e7d272e41,cf4fe429-5f3f-4bea-9e7b-453bfbfe73fd,Focus Pomodoro Sessions,Productivity,1,2,3,Increment,Completed Windows 11 desktop build,,2026-11-11T04:30:05.6573840+00:00
+bcb43b77-2ace-4dae-9499-f4636933237e,91167118-6a8a-4965-b7bc-71631e37a4dc,Daily Water Glasses,Health,1,3,4,Increment,Post-workout glass of water,,2026-11-11T04:30:05.6097816+00:00

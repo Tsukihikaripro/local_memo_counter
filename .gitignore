@@ -1,8 +1,0 @@
-data/
-app/data/
-bin/
-obj/
-test_artifacts/
-.build_env/temp/
-*.old
-
